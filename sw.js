@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mahdisalek-v4.15'
+const CACHE_NAME = 'mahdisalek-v4.16'
 const PRECACHE_ASSETS = [
   '/',
   '/?source=pwa',
