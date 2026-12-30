@@ -25,8 +25,8 @@ Mahdi Salek builds feature-rich web applications with an emphasis on product thi
 - [TypeScript](https://www.typescriptlang.org/): Typed superset of JavaScript
 - [Pinia](https://pinia.vuejs.org/): State management for Vue
 - [Nuxt i18n](https://i18n.nuxtjs.org/): Internationalization for Nuxt
-- Product & UI Craft: Design systems, complex form UX & state persistence, data tables, responsive design, WCAG accessibility, LTR/RTL layouts, and light/dark themes.
-- Tooling & Quality: Git, GitHub Actions, Docker, Vite, Vitest, Core Web Vitals, npm, Bun, ESLint, and Prettier.
+- Product & UI Craft: Design systems, SSR, code splitting, lazy loading, SEO, REST APIs, complex form UX & state persistence, data tables, responsive design, WCAG accessibility, Figma, LTR/RTL layouts, and light/dark themes.
+- Tooling & Quality: Git, GitHub Actions, Docker, CI/CD, Vite, Vitest, Webpack, Core Web Vitals, npm, Bun, ESLint, Prettier, and Agile/Scrum.
 
 ## Professional Focus
 

@@ -11,7 +11,7 @@ Status: Open to new opportunities and interesting projects
 
 Building web products that feel intentional.
 
-Mahdi bridges the gap between user experience, product logic, and high-performance frontend engineering. Specializing in Vue and Nuxt, he builds intuitive dashboards, data-dense interfaces, and resilient web applications that turn complex workflows into effortless user experiences.
+With 8+ years of experience, Mahdi bridges the gap between user experience, product logic, and high-performance frontend engineering. Specializing in Vue and Nuxt, he builds intuitive dashboards, data-dense interfaces, and resilient web applications that turn complex workflows into effortless user experiences.
 
 ### Core stack
 
@@ -32,6 +32,8 @@ Great frontend engineering isn't just about rendering mockups—it’s about und
 
 He cares deeply about edge cases: smooth empty states, optimistic updates, offline resilience, and accessible interactions. Whether architecting scalable state with Pinia or cutting initial load times with Nuxt SSR, his goal is always to deliver speed, clarity, and reliability to the end user.
 
+Most recently, he led the front-end modernization of an industrial ERP platform (100+ modules) with Vue, Nuxt, TypeScript, Pinia, and Vuetify, cutting page load time from 5s to under 2s (60%+ faster), reducing initial bundle size by 75% (2 MB to 0.5 MB) via SSR and code splitting, and consolidating 40+ duplicated components into a shared design system that eliminated ~70% of legacy code.
+
 ### Key facts
 
 - Vue & Nuxt Ecosystem: SSR, fast first paint & SEO-ready web products
@@ -46,15 +48,15 @@ A practical stack for shipping real products.
 
 ### Front-end
 
-Vue, Nuxt, Vuetify, TypeScript, JavaScript, Pinia, i18n, VueUse, Vue Router
+Vue, Nuxt, Vuetify, TypeScript, JavaScript, Pinia, i18n, VueUse, Vue Router, Design Systems, SSR, Code Splitting, Lazy Loading, REST APIs, SEO
 
 ### UI, UX & Styling
 
-Design Systems, Form & Table UX, WCAG a11y, Responsive Design, Tailwind, HTML, CSS, Sass, LTR/RTL support, light/dark themes
+Design Systems, Form & Table UX, WCAG a11y, Responsive Design, Tailwind, HTML, CSS, Sass, Figma, LTR/RTL support, light/dark themes
 
 ### Tooling & Quality
 
-Git, GitHub Actions, Docker, Vite, Vitest, Core Web Vitals, npm, bun, ESLint, Prettier
+Git, GitHub Actions, Docker, CI/CD, Vite, Vitest, Webpack, Core Web Vitals, npm, bun, ESLint, Prettier, Agile / Scrum
 
 ## Projects
 

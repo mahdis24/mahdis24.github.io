@@ -10,7 +10,7 @@
     name: 'Mahdi Salek',
     role: 'Senior Product-Minded Front-End Engineer',
     summary:
-      'Bridges user experience, product logic, and high-performance frontend engineering. Specializing in Vue & Nuxt, he builds intuitive dashboards, data-dense interfaces, and resilient web applications that turn complex workflows into effortless user experiences.',
+      '8+ years of experience bridging user experience, product logic, and high-performance frontend engineering. Specializing in Vue & Nuxt, he builds intuitive dashboards, data-dense interfaces, and resilient web applications that turn complex workflows into effortless user experiences.',
     work: 'Dashboards, admin tools, data-heavy views and feature-rich web applications.',
     focus: [
       'Vue & Nuxt ecosystem (including SSR)',
@@ -30,7 +30,13 @@
       'Pinia',
       'i18n',
       'VueUse',
-      'Vue Router'
+      'Vue Router',
+      'Design Systems',
+      'SSR',
+      'Code Splitting',
+      'Lazy Loading',
+      'REST APIs',
+      'SEO'
     ],
     ui_styling: [
       'Design Systems',
@@ -40,6 +46,7 @@
       'HTML',
       'CSS',
       'Sass',
+      'Figma',
       'LTR/RTL',
       'Light/Dark Themes'
     ],
@@ -47,13 +54,16 @@
       'Git',
       'GitHub Actions',
       'Docker',
+      'CI/CD',
       'Vite',
       'Vitest',
+      'Webpack',
       'Core Web Vitals',
       'npm',
       'bun',
       'ESLint',
-      'Prettier'
+      'Prettier',
+      'Agile / Scrum'
     ]
   }
 
@@ -71,6 +81,13 @@
       description:
         'Combines digital solutions with ecological sustainability, creating a bridge between technology and environmental protection.',
       url: 'https://procycons.com/'
+    },
+    {
+      name: 'iPhone Backup Sync',
+      category: 'Open Source · Desktop Utility',
+      description:
+        'A high-reliability Windows desktop utility built to solve iPhone photo and video backup freezes over USB. Explores AI-assisted systems engineering by pairing a reactive Vue 3 and TypeScript interface with a Rust and Tauri v2 streaming backend to communicate directly with Windows Portable Devices (WPD) protocols without cloud subscriptions.',
+      url: 'https://mahdis24.tech/iphone-backup-sync/'
     }
   ]
 
